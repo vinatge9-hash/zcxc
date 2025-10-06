@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Brewed Awakenings Coffee Shop. We would love to hear from you!">
+    <title>Contact Us | Brewed Awakenings</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3C2A21;
+            --secondary: #85583A;
+            --accent: #E0A36D;
+            --glass-bg: rgba(60, 42, 33, 0.7);
+            --glass-border: rgba(133, 88, 58, 0.2);
+            --shadow-color: rgba(224, 163, 109, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-light-mode">
+    <nav class="glass-nav fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="text-3xl font-bold">Brewed Awakenings</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-lg hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="menu.html" class="text-lg hover:text-accent transition-colors duration-300">Menu</a>
+                    <a href="#about" class="text-lg hover:text-accent transition-colors duration-300">About</a>
+                    <a href="#contact" class="text-lg hover:text-accent transition-colors duration-300">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="contact" class="py-24 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-5xl font-bold mb-8" data-animate="words">Contact Us</h2>
+            <p class="text-lg mb-6 text-gray-300">We'd love to hear from you! Please fill out the form below.</p>
+            <form class="flex flex-col items-center max-w-md mx-auto">
+                <input type="text" placeholder="Your Name" class="mb-4 p-3 rounded border border-gray-300" required>
+                <input type="email" placeholder="Your Email" class="mb-4 p-3 rounded border border-gray-300" required>
+                <textarea placeholder="Your Message" class="mb-4 p-3 rounded border border-gray-300" rows="4" required></textarea>
+                <button class="px-10 py-3 glass-button rounded-full font-semibold text-lg magnetic">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        // Initialize all systems
+        initParticles();
+        initCustomCursor();
+        initDarkMode();
+    </script>
+</body>
+</html>
