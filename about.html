@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about Brewed Awakenings coffee shop, our story, values, and commitment to quality.">
+    <title>About Us | Brewed Awakenings</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3C2A21;
+            --secondary: #85583A;
+            --accent: #E0A36D;
+            --glass-bg: rgba(60, 42, 33, 0.7);
+            --glass-border: rgba(133, 88, 58, 0.2);
+            --shadow-color: rgba(224, 163, 109, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-light-mode">
+    <nav class="glass-nav fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="text-3xl font-bold">Brewed Awakenings</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-lg hover:text-accent transition-colors duration-300">Home</a>
+                    <a href="menu.html" class="text-lg hover:text-accent transition-colors duration-300">Menu</a>
+                    <a href="#about" class="text-lg hover:text-accent transition-colors duration-300">About</a>
+                    <a href="#contact" class="text-lg hover:text-accent transition-colors duration-300">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-24 px-4 text-center">
+        <h2 class="text-5xl font-bold mb-8" data-animate="words">About Brewed Awakenings</h2>
+        <p class="text-lg mb-4 text-gray-300">At Brewed Awakenings, we take pride in sourcing the finest coffee beans to create the perfect cup. Our team is dedicated to providing a welcoming space for everyone.</p>
+        <p class="text-lg mb-8 text-gray-300">Join us for a cozy meet-up or simply enjoy a moment of peace with your favorite brew.</p>
+        <button class="px-10 py-5 glass-button rounded-full font-semibold text-lg magnetic">Visit Us</button>
+    </section>
+
+    <script>
+        // Initialize all systems
+        initParticles();
+        initCustomCursor();
+        initDarkMode();
+    </script>
+</body>
+</html>
